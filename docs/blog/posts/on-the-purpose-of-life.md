@@ -20,6 +20,8 @@ description: The purpose of life is to bring glory to God — not because God ne
 
 I always thought that some bible verses make God sound a bit prideful.
 
+<!-- more -->
+
 > For my own sake, for my own sake, I do this.
 > How can I let myself be defamed?
 > I will not yield my glory to another.
