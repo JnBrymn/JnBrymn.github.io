@@ -43,6 +43,10 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+# Secret Files ships its reviewed editor assets and license notices.
+!docs/vendor/
+!docs/vendor/toast-ui/
+!docs/vendor/toast-ui/**
 
 # System files
 .DS_Store

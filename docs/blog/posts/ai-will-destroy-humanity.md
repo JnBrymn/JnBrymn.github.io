@@ -51,11 +51,6 @@ If for some reason AI deemed us physically threatening, then, with sufficient ro
 
 
 ## Or it could be a utopia!
-I don't want to be an alarmist. A utopia actually _is_ a possibility, and with AI we are developing capabilities that could lead to an explosion of new technologies, greatly increased efficiency, new artistic and creative mediums, cured diseases, and prosperity.
+In this post I'm intentionally being alarmist because I want to get all of these ideas down on paper. A utopia actually _is_ a possibility, and with AI we are developing capabilities that could lead to an explosion of new technologies, greatly increased efficiency, new artistic and creative mediums, cured diseases, and prosperity.
 
 The more likely possibility is that it will be neither utopia nor dystopia. Instead it will just be different – radically different – and like we've always done, we'll deal with it. This is honestly the future I'm hoping for.
-
-But, today I was feeling concerned about the negative outcomes, so I decided to capture it in text. I pray to God we don't see them!
-
-
-
